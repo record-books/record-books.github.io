@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>나가노 히로유키 서평 모음 | Record</title><meta name="description" content="나가노 히로유키, 2편의 기록: 수학력 수학 본능을 깨우는 7가지 발상법, 어마어마한 수학"><link rel="canonical" href="https://record-books.github.io/author/%EB%82%98%EA%B0%80%EB%85%B8-%ED%9E%88%EB%A1%9C%EC%9C%A0%ED%82%A4.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="나가노 히로유키"><meta property="og:description" content="나가노 히로유키, 2편의 기록: 수학력 수학 본능을 깨우는 7가지 발상법, 어마어마한 수학"><meta property="og:type" content="website"><meta property="og:url" content="https://record-books.github.io/author/%EB%82%98%EA%B0%80%EB%85%B8-%ED%9E%88%EB%A1%9C%EC%9C%A0%ED%82%A4.html"><meta property="og:image" content="https://record-books.github.io/previews/record.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><div class="wrap page"><div class="head"><h1>나가노 히로유키</h1><p class="count">2편</p></div><ul class="books covers"><li data-subject="math|수학" data-rating="3" data-year="2024" data-text="수학력 수학 본능을 깨우는 7가지 발상법 나가노 히로유키 수학적 감각은 모두가 일상에서 사용하고 있다."><a class="book" href="/2024/11/7.html" style="--paper:#101f63;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2024/11/7.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2024/11/7.svg" alt="" loading="lazy"><span class="foot"><span class="t">수학력 수학 본능을 깨우는 7가지 발상법</span><span class="a">나가노 히로유키</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">수학적 감각은 모두가 일상에서 사용하고 있다.</span></a></li><li data-subject="math|수학" data-rating="3" data-year="2023" data-text="어마어마한 수학 나가노 히로유키 가볍게 읽기 좋다."><a class="book" href="/2023/01/blog-post.html" style="--paper:#1d3fcf;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2023/01/blog-post.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/01/blog-post.svg" alt="" loading="lazy"><span class="foot"><span class="t">어마어마한 수학</span><span class="a">나가노 히로유키</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">가볍게 읽기 좋다.</span></a></li></ul></div></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html>

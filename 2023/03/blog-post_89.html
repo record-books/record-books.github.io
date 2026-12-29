@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>딥 워크 - 칼 뉴포트 서평 | Record</title><meta name="description" content="필요한 것은, 딥 워크를 해야겠다는 집념이다. 딥 워크에서 동떨어진 현실을 직시하는 것이다. 중요한 지적이다. 되새김 하느니 멍 때리는 게 낫다."><link rel="canonical" href="https://record-books.github.io/2023/03/blog-post_89.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="딥 워크"><meta property="og:description" content="필요한 것은, 딥 워크를 해야겠다는 집념이다. 딥 워크에서 동떨어진 현실을 직시하는 것이다. 중요한 지적이다. 되새김 하느니 멍 때리는 게 낫다."><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2023/03/blog-post_89.html"><meta property="og:image" content="https://record-books.github.io/previews/2023/03/blog-post_89.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"딥 워크","author":[{"@type":"Person","name":"칼 뉴포트"}]},"reviewRating":{"@type":"Rating","ratingValue":3,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2023-03-20"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#882600;--on-paper:#ffffff"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2023/03/blog-post_89.svg"><img src="/art/slim/2023/03/blog-post_89.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">딥 워크</h1><p class="facts"><span>지은이 <a href="/author/%EC%B9%BC-%EB%89%B4%ED%8F%AC%ED%8A%B8.html">칼 뉴포트</a></span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span><time datetime="2023-03-20">2023년 3월 20일</time><a href="/genre/%EC%9E%90%EA%B8%B0%EA%B3%84%EB%B0%9C.html">자기계발</a></span></p></div></header><div class="read prose" style="--rule-light:#882600;--rule-dark:#ffb27a"><p>필요한 것은, 딥 워크를 해야겠다는 집념이다. 딥 워크에서 동떨어진 현실을 직시하는 것이다.</p>
+<blockquote id="q1" data-chapter="대체 불가능한 전문가가 되는 법" data-speaker="" data-pagefind-title="대체 불가능한 전문가가 되는 법">
+<p>슈퍼스타가 되려면 연관된 기술을 습득하는 것으로는 충분치 않다. 잠재된 능력을 사람들이 중시하는 유형의 결과물로 바꿔야 한다. 가령 많은 개발자들은 프로그래밍을 잘한다. 그러나 앞서 슈퍼스타의 사례로 든 데이비드 핸슨은 프로그래밍 능력을 발휘하여 '루비 온 레일스'라는 프로그램을 개발했다. 그는 루비 온 레일스를 개발하기 위해 능력을 한계까지 밀어붙여서 분명한 가치를 지니는 구체적인 결과물을 만들어 냈다.</p>
+<p class="quote-source">대체 불가능한 전문가가 되는 법</p>
+</blockquote>
+<blockquote id="q2" data-chapter="몰입과 집중을 방해하는 세상" data-speaker="" data-pagefind-title="몰입과 집중을 방해하는 세상">
+<p>생산성의 대리 지표로 쓰이는 분주함: 생산성과 가치를 분명하게 나타내는 지표가 없는 상황에서 지식 노동자들이 산업 시대의 지표로 퇴행하여 겉으로 일을 많이 하는 모습을 보이려 드는 것</p>
+<p class="quote-source">몰입과 집중을 방해하는 세상</p>
+</blockquote>
+<blockquote id="q3" data-chapter="집중하는 삶이 최선의 삶이다" data-speaker="" data-pagefind-title="집중하는 삶이 최선의 삶이다">
+<p>두뇌는 우리가 관심을 기울이는 대상을 토대로 세계관을 형성한다. 그래서 암에 걸렸다는 사실에 집중하면 삶이 어둡고 불행해지지만 저녁에 즐기는 마티니에 집중하면 삶이 더욱 즐거워진다. 두 상황에서 주어진 여건이 같다고 해도 말이다. 갤러거는 "당신이 어떤 사람인지, 무엇을 생각하고, 느끼고, 실행하고, 사랑하는지는 집중하는 대상의 총합이다."라고 지적한다.... 피상적인 문제들로 가득한 유혹적인 환경에 정신을 팔면 갤러거가 신경과학을 통해 파악한 또 다른 함정에 빠질 위험이 있다. 그녀는 이렇게 밝혔다. "5년 동안 주의에 대한 글을 쓴 후 몇 가지 뼈아픈 진실을 알 게 되었다. (그중 하나는) '느슨한 정신은 악마의 작업실'이라는 말이다. 집중력을 잃으면 우리의 정신은 삶에서 잘된 것이 아니라 잘못된 것에 집착하는 경향을 지닌다.</p>
+<p class="quote-source">집중하는 삶이 최선의 삶이다</p>
+</blockquote>
+<blockquote id="q4" data-chapter="<실용주의 프로그래머> 인용" data-speaker="" data-pagefind-title="<실용주의 프로그래머> 인용">
+<p>프로젝트의 전반적인 구조 안에는 항상 개인성과 장인 정신을 발휘할 여지가 있다. 지금부터 100년 후에 우리가 하는 일은 아주 구식으로 보일지도 모른다. 오늘날의 토목 엔지니어들에게 중세 성당 건축가들이 사용한 기술이 그렇게 보이듯 말이다. 그러나 우리의 장인 정신은 여전히 존중받을 것이다. ... 다시 말해서 드레이퍼스와 켈리가 말한 의미를 창출하려고 반드시 헛간에서 땀을 흘릴 필요는 없다.</p>
+<p class="quote-source"><span class="tie">&lt;실</span>용주의 프로그래머&gt; 인용</p>
+</blockquote>
+<blockquote id="q5" data-chapter="몰두하라" data-speaker="" data-pagefind-title="몰두하라">
+<p>연구팀은 피실험자들에게 자동차 구입과 관련된 복잡한 결정에 필요한 정보를 제공했다. 이때 절반은 세심하게 따져서 최선의 결정을 내리라는 요청을 받았다. 반면 나머지 절반은 정보를 읽은 다음 쉬운 퍼즐을 풀면서 딴짓을 하다가 고민할 시간 없이 바로 결정하라는 요청을 받았다. 그 결과 딴짓을 한 집단이 더 나은 결정을 내렸다. ... 가령 수학 문제를 풀 때는 의식만이 정확성을 기하는 데 필요한 수학적 규칙을 따를 수 있다. 반면 대량의 정보와 모호하며, 심지어 상충하는 복수의 제약을 수반하는 결정에는 무의식이 적합하다.</p>
+<p class="quote-source">몰두하라</p>
+</blockquote>
+<blockquote id="q6" data-chapter="무료함을 받아들여라" data-speaker="" data-pagefind-title="무료함을 받아들여라">
+<p>초심자가 생산적 명상을 시도할 때 두뇌가 처음 하는 반항은 관련이 없으면서도 흥미로워 보이는 생각을 떠올리는 것이다. ... 이런 잡념은 여러 측면에서 생산적 명상을 하는 습관을 기를 때 쓰러트려야 할 명백한 적이다. 그보다 은근하지만 마찬가지로 강력한 적은 되새김이다. 두뇌는 어려운 문제에 직면하면 과도하게 원기를 소모하는 일을 피하는 쪽으로 진화해 왔다. 그 한 가지 방법이 문제를 더 깊이 파고드는 것이 아니라 이미 알고 있는 내용을 계속 되새기는 것이다. 가령 논증 작업을 할 때 나의 두뇌는 해답을 향해 나아가는 어려운 작업을 피하려고 간단한 예비 결론을 계속 다시 이끌어 낸다. 이런 되새김을 하지 않도록 주의해야 한다. 생산적 명상을 금세 좌절시킬 수 있기 때문이다. 되새김을 인지했을 때는 자신을 상기시키고 다음 단계로 주의를 유도하라.</p>
+<p class="quote-source">무료함을 받아들여라</p>
+</blockquote>
+<p>중요한 지적이다. 되새김 하느니 멍 때리는 게 낫다.</p>
+<blockquote id="q7" data-chapter="소셜 미디어를 끊어라" data-speaker="" data-pagefind-title="소셜 미디어를 끊어라">
+<p>나는 이 블로그에 스물한 살 대학생으로서 느끼는 삶에 대한 감상들을 적었다. 인정하기 창피하지만 문자 그대로 한 사람도 글을 읽지 않는 기간이 상당히 길었다. ... 내가 보기에 소셜 미디어가 급격하게 부상한 부분적인 요인은 실질적인 가치를 생산하는 어려운 일과 사람들의 주의를 끄는 긍정적인 성과 사이의 연관성을 끊은 데 있다. 소셜 미디어는 이 둘 사이의 시대를 초월하는 자본주의적 교환관계를 얄팍한 집산주의적 대안, 즉 가치에 상관없이 내 말을 들어주면 당신 말도 들어주는 교환 관계로 바꾸었다.</p>
+<p class="quote-source">소셜 미디어를 끊어라</p>
+</blockquote>
+<blockquote id="q8" data-chapter="소셜 미디어를 끊어라" data-speaker="" data-pagefind-title="소셜 미디어를 끊어라">
+<p>여가 시간을 체계적으로 계획하는 일은 휴식이라는 목표에 어긋난다고 우려할 수도 있다. 흔히 휴식을 취하려면 계획이나 의무에서 완전히 벗어나야 한다고 믿기 때문이다. ... 열여섯 시간 동안 온전히 기운을 쓰면 일하는 여덟 시간의 가치가 줄어든다고? 그렇지 않다. 확신하건대 오히려 그 가치가 늘어날 것이다. 우리가 알아야 할 핵심적인 사실은 정신이 어려운 일을 지속하는 능력을 지녔다는 것이다. 정신은 팔이나 다리처럼 지치지 않는다. 정신이 원하는 것은 잠자는 경우를 제외하고는 휴식이 아니라 변화다. ... 요컨대 오락용 사이트가 지닌 중독성 강한 인력을 제거하려면 두뇌에 양질의 대안을 제공해야 한다.</p>
+<p class="quote-source">소셜 미디어를 끊어라</p>
+</blockquote>
+<blockquote id="q9" data-chapter="맺음말" data-speaker="" data-pagefind-title="맺음말">
+<p>편안함과 불안을 뿌리치고 온전한 지적 역량을 발휘하여 중요한 성과를 이루려 노력하면 앞서 그 길을 간 다른 사람들처럼 몰입이 생산성과 의미로 가득한 삶을 만든다는 사실을 알게 될 것이다. 1부에서 "나는 집중하는 삶을 살 것이다. 그것이 최선의 삶이기 때문이다."라는 위니프리드 갤러거의 말을 인용했다. 나는 이 말에 동의한다. 빌 게이츠도 동의할 것이다. 그리고 이 책을 읽은 지금 당신도 동의하기를 바란다.</p>
+<p class="quote-source">맺음말</p>
+</blockquote>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="work|자기계발" data-rating="3" data-year="2025" data-text="슬로우 워크 칼 뉴포트 코로나 시기에 반강제적으로 재택근무를 도입하면서 리더는 직원들이 얼마나 바쁜지 찔러 보는 데 혈안이 되었다."><a class="book" href="/2025/06/blog-post_2.html" style="--paper:#882600;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/06/blog-post_2.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/06/blog-post_2.svg" alt="" loading="lazy"><span class="foot"><span class="t">슬로우 워크</span><span class="a">칼 뉴포트</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">코로나 시기에 반강제적으로 재택근무를 도입하면서 리더는 직원들이 얼마나 바쁜지 찔러 보는 데 혈안이 되었다.</span></a></li><li data-subject="work|자기계발" data-rating="5" data-year="2025" data-text="몰입 확장판 황농문 내일 회사 갈 생각으로 잠자리가 불편하다."><a class="book" href="/2025/11/blog-post_5.html" style="--paper:#f0a27a;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/11/blog-post_5.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_5.svg" alt="" loading="lazy"><span class="foot"><span class="t">몰입 확장판</span><span class="a">황농문</span><span class="rating" role="img" aria-label="만족도 5단계 중 5"><span>●●●●●</span><span class="off"></span></span></span></span><span class="saying">내일 회사 갈 생각으로 잠자리가 불편하다.</span></a></li><li data-subject="work|경영" data-rating="4" data-year="2025" data-text="성과를 내는 사람의 생각 정리법 나현진 노션을 광고하는 책도 봤다."><a class="book" href="/2025/11/blog-post_94.html" style="--paper:#f0a27a;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/11/blog-post_94.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_94.svg" alt="" loading="lazy"><span class="foot"><span class="t">성과를 내는 사람의 생각 정리법</span><span class="a">나현진</span><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span></span></span><span class="saying">노션을 광고하는 책도 봤다.</span></a></li><li data-subject="humanities|심리학" data-rating="4" data-year="2023" data-text="주의력 연습 아미시 자 나는 책의 내용을 50%밖에 이해하지 못했다."><a class="book" href="/2023/01/blog-post_59.html" style="--paper:#c3a5f3;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2023/01/blog-post_59.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/01/blog-post_59.svg" alt="" loading="lazy"><span class="foot"><span class="t">주의력 연습</span><span class="a">아미시 자</span><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span></span></span><span class="saying">나는 책의 내용을 50%밖에 이해하지 못했다.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><a href="/2023/03/blog-post_20.html"><small>이전 기록</small>당신의 영성유형을 발견하라</a><a href="/2023/03/9.html"><small>다음 기록</small>개발자 원칙</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "딥 워크";
+const authors = ["칼 뉴포트"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>

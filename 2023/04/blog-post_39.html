@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>이게 무슨 일이야! - 우아한형제들 서평 | Record</title><meta name="description" content="일에 대해 이런 얘기도 할 수 있구나 싶다. 한명수 CCO의 글은 재미있게 읽을만했다."><link rel="canonical" href="https://record-books.github.io/2023/04/blog-post_39.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="이게 무슨 일이야!"><meta property="og:description" content="일에 대해 이런 얘기도 할 수 있구나 싶다. 한명수 CCO의 글은 재미있게 읽을만했다."><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2023/04/blog-post_39.html"><meta property="og:image" content="https://record-books.github.io/previews/2023/04/blog-post_39.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"이게 무슨 일이야!","author":[{"@type":"Person","name":"우아한형제들"}]},"reviewRating":{"@type":"Rating","ratingValue":2,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2023-04-15"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#882600;--on-paper:#ffffff"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2023/04/blog-post_39.svg"><img src="/art/slim/2023/04/blog-post_39.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">이게 무슨 일이야!</h1><p class="facts"><span>지은이 우아한형제들</span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span><time datetime="2023-04-15">2023년 4월 15일</time><a href="/genre/%EA%B2%BD%EC%98%81.html">경영</a></span></p></div></header><div class="read prose" style="--rule-light:#882600;--rule-dark:#ffb27a"><p>일에 대해 이런 얘기도 할 수 있구나 싶다.</p>
+<p>한명수 CCO의 글은 재미있게 읽을만했다.</p>
+<blockquote id="q1" data-chapter="프롤로그" data-speaker="" data-pagefind-title="프롤로그">
+<p>예나 지금이나 우리의 일상에서 일에 대한 고민은 빠질 수가 없습니다. ... 일을 고민하는 방향에도 변화가 생겼습니다. 과거에는 열심히 일하는 법에 집중했다면, 요즘 우리는 나답게 살아가는 모습이자 의미와 재미를 찾는 수단으로써 일을 고민합니다. 어떤 이유에서든 일에 대한 이야기를 자주 꺼낼수록 더 즐겁게 일할 수 있다는 사실만은 분명해 보입니다.</p>
+<p class="quote-source">프롤로그</p>
+</blockquote>
+<blockquote id="q2" data-chapter="송파구에서 일을 더 잘하는 11가지 방법" data-speaker="" data-pagefind-title="송파구에서 일을 더 잘하는 11가지 방법">
+<p><span class="tie">&lt;왜</span> 일하는가&gt;는 저의 인생책이에요. ... 서양 사상에서 일이라는 건 징벌 같은 거예요. 기독교 사상에서는 아담과 하와가 선악과를 먹고 노동을 계속하며 살게 되죠. ... 하지만 이나모리 가즈오 회장님은 일을 다시 정의해요. '일은 한 사람의 인격을 높이는 훌륭한 도구다'라고요. 일은 계속 자신을 다듬고 수련하는 과정이라는 이야기를 보면서 일에 대한 제 태도를 완전히 바꾸게 됐어요. ... 이걸 알고 일해보니 사람들과의 갈등 속에서도 나 자신에 대해 여러 가지를 알게 되더라고요. 나는 이런 것. 이런 사람들을 싫어하고, 저런 건 정말 좋아하는구나 하고요. 작은 일을 하다가도 어디에서 성취감을 느끼는지 알 게 되고, 이걸 더 잘하기 위해 무엇을 더 연마하고 어떻게 봐야 할지 계속 연구하게 되니까 일도 더 재미있어지고요.</p>
+<p class="quote-source">송파구에서 일을 더 잘하는 11가지 방법</p>
+</blockquote>
+<blockquote id="q3" data-chapter="일 잘하는 &#x27;척&#x27;하는 법" data-speaker="" data-pagefind-title="일 잘하는 &#x27;척&#x27;하는 법">
+<p>'일 잘하는 척', '척'이 무슨 뜻이냐면 '가짜'예요. 알죠? 진짜인 척하는 가짜. 그게 '척'이에요. 이게 필요해요. 처음부터 잘하는 사람이 어디 있어요. 각자 하는 일 다 다르겠지만 처음에는 뭐든 배우면서 일하는 거잖아요. 뭘 배우냐, 겉모양 따라 하면서 성취감을 느끼고 칭찬받고 그러는 거예요. 근데 '척'이라고 했잖아요. 가짜. 가짜인데 칭찬받으면 약간 부끄럽지 않겠어요? 척하다 보면 성취감도 느끼고 부끄럽기도 하니까, 성취감 느꼈다가 부끄러웠다가 또 막 성취감에 취했다가 부끄러워하면서 앞으로 나아가는 이야기예요.</p>
+<p class="quote-source">일 잘하는 '척'하는 법</p>
+</blockquote>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="math|수학" data-rating="3" data-year="2025" data-text="수학을 좋아하지는 않지만, 어쩌면 재미있을지도 모르는 니노미야 아쓰토 수학 공부하러 대학원에 가는 건 좋은 생각이 아닐지 모른다."><a class="book" href="/2025/06/blog-post_1.html" style="--paper:#1d3fcf;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/06/blog-post_1.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/06/blog-post_1.svg" alt="" loading="lazy"><span class="foot"><span class="t">수학을 좋아하지는 않지만, 어쩌면 재미있을지도 모르는</span><span class="a">니노미야 아쓰토</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">수학 공부하러 대학원에 가는 건 좋은 생각이 아닐지 모른다.</span></a></li><li data-subject="work|경영" data-rating="2" data-year="2024" data-text="이기적 리더 : 구성원과 조직을 키우는 김한솔 그러니까, 언제나, 내가 먼저 살고 볼 일이다."><a class="book" href="/2024/11/blog-post_79.html" style="--paper:#882600;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2024/11/blog-post_79.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2024/11/blog-post_79.svg" alt="" loading="lazy"><span class="foot"><span class="t">이기적 리더 : 구성원과 조직을 키우는</span><span class="a">김한솔</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">그러니까, 언제나, 내가 먼저 살고 볼 일이다.</span></a></li><li data-subject="work|경영" data-rating="4" data-year="2023" data-text="아이디어 불패의 법칙 알베르토 사보이아 쉽고 재미있게 읽힌다."><a class="book" href="/2023/01/blog-post_6.html" style="--paper:#47260f;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2023/01/blog-post_6.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/01/blog-post_6.svg" alt="" loading="lazy"><span class="foot"><span class="t">아이디어 불패의 법칙</span><span class="a">알베르토 사보이아</span><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span></span></span><span class="saying">쉽고 재미있게 읽힌다.</span></a></li><li data-subject="humanities|사회" data-rating="3" data-year="2022" data-text="도대체 가짜 뉴스가 뭐야 카롤리네 쿨라 나도 가끔 뉴스를 본다."><a class="book" href="/2022/12/blog-post_82.html" style="--paper:#e0d0fb;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2022/12/blog-post_82.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2022/12/blog-post_82.svg" alt="" loading="lazy"><span class="foot"><span class="t">도대체 가짜 뉴스가 뭐야</span><span class="a">카롤리네 쿨라</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">나도 가끔 뉴스를 본다.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><a href="/2023/04/blog-post_73.html"><small>이전 기록</small>은밀한 설계자들</a><a href="/2023/04/2022.html"><small>다음 기록</small>2022 올해의 문제소설</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "이게 무슨 일이야!";
+const authors = ["우아한형제들"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>

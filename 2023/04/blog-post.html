@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>오늘 또 일을 미루고 말았다 - 나카지마 사토시 서평 | Record</title><meta name="description" content="좋아하는 일에 시간을 쓰기위해 지금 하는 것을 빠르게 끝내는 방법. 늘 시간의 소중함을 알아야 한다."><link rel="canonical" href="https://record-books.github.io/2023/04/blog-post.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="오늘 또 일을 미루고 말았다"><meta property="og:description" content="좋아하는 일에 시간을 쓰기위해 지금 하는 것을 빠르게 끝내는 방법. 늘 시간의 소중함을 알아야 한다."><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2023/04/blog-post.html"><meta property="og:image" content="https://record-books.github.io/previews/2023/04/blog-post.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"오늘 또 일을 미루고 말았다","author":[{"@type":"Person","name":"나카지마 사토시"}]},"reviewRating":{"@type":"Rating","ratingValue":3,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2023-04-02"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#f26829;--on-paper:#15161a"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2023/04/blog-post.svg"><img src="/art/slim/2023/04/blog-post.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">오늘 또 일을 미루고 말았다</h1><p class="facts"><span>지은이 나카지마 사토시</span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span><time datetime="2023-04-02">2023년 4월 2일</time><a href="/genre/%EC%9E%90%EA%B8%B0%EA%B3%84%EB%B0%9C.html">자기계발</a></span></p></div></header><div class="read prose" style="--rule-light:#f26829;--rule-dark:#f26829"><p>좋아하는 일에 시간을 쓰기위해 지금 하는 것을 빠르게 끝내는 방법. 늘 시간의 소중함을 알아야 한다.</p>
+<blockquote id="q1" data-chapter="효율적인 시간 관리가 일류를 만든다" data-speaker="" data-pagefind-title="효율적인 시간 관리가 일류를 만든다">
+<p>'평가 공포증'을 이야기하면서 언급했듯이, 100점짜리 결과물을 만들어내려고 애쓰다 보면 스스로의 기준은 점점 높아지고 상사의 기대에 응할 수 없을 거라는 불안감이 증폭된다. 이래서 는 일을 끝낼 수 없다. 모든 일은 반드시 수정하게 되어 있다. 결과물이 70점 혹은 80점짜리라도 상관없으니 일의 전체 그림을 그리는 것부터 시작하라. 스마트폰 애플리케이션이 업데이트를 반복하는 이유를 생각해 보면 된다. 처음부터 완벽한 결과물은 존재하지 않는다. 그보다는 빨리 전체 그림을 그리고, 남은 시간에 천천히 개선과 보완을 거듭하는 편이 낫다.</p>
+<p class="quote-source">효율적인 시간 관리가 일류를 만든다</p>
+</blockquote>
+<blockquote id="q2" data-chapter="2대 8 법칙으로 스타트 대시" data-speaker="" data-pagefind-title="2대 8 법칙으로 스타트 대시">
+<p>상사가 열흘 후까지 일을 마무리해 달라고 당신에게 업무를 맡겼다. 자, 그럼 이제부터 어떻게 해야 할까? 일단 가장 먼저 반드시 '마감을 지킨다'라는 전제로 일정을 짜야한다. 그렇게 하면 업무에 진지하게 임할 수 있다. 다음과 같이 말이다.</p>
+<p>① 검토할 시간을 2일 달라고 요청한 후, 일을 시작한다. (마감일을 지킬 수 있을지 예측하는 기간)</p>
+<p>② 2일 동안 총업무량의 80%를 끝낸다.</p>
+<p>③ 2일 동안 총업무량의 80%를 끝내지 못했다면 기간 연장을 요청한다.</p>
+<p>... 시간이 많을 때 혼신의 힘을 다해 열정적으로 일을 하고, 마감일 다가올 때 천천히 마무리하는 것. 이것이 나의 업무 처리 방식이다.... 왜 이렇게 힘들게 스타트 대시를 하느냐고 묻는다면, 나는 당신의 라스트 스퍼트 지향성을 교정하기 위해서라고 대답하겠다.</p>
+<p class="quote-source">2대 8 법칙으로 스타트 대시</p>
+</blockquote>
+<blockquote id="q3" data-chapter="목적이 있으면 공부가 쉬워진다" data-speaker="" data-pagefind-title="목적이 있으면 공부가 쉬워진다">
+<p>공부는 어디까지나 수단이다. 그 수단을 활용해 이루고 싶은 목적이 있을 경우에만 유용하다. 시간의 여유가 있다면 굳이 의미 없는 공부에 매달리기보다는 좋아하는 일에 투자하는 편이 훨씬 낫다.</p>
+<p class="quote-source">목적이 있으면 공부가 쉬워진다</p>
+</blockquote>
+<blockquote id="q4" data-chapter="실패보다 더 두려운 것" data-speaker="" data-pagefind-title="실패보다 더 두려운 것">
+<p>불가능하다고 지레 포기하는 사람들 중에는 사실 아무것도 해보지 않은 경우가 많다. 물론 나 역시, 내가 선택한 모든 일에서 성공한 것은 아니다. 참여한 프로젝트의 70%가 실패로 끝났다. 늘 새로운 일에 도전하려 했던 탓에 주변 동료들의 비난과 반대에 부딪친 적도 많았다. 그래도 나는 포기하지 않았다. 그건 아마 실패보다 내가 하고 싶은 일을 못하게 되는 것이 더 두려웠기 때문이리라.</p>
+<p class="quote-source">실패보다 더 두려운 것</p>
+</blockquote>
+<blockquote id="q5" data-chapter="성공의 비밀" data-speaker="" data-pagefind-title="성공의 비밀">
+<p>행복한 인생을 살 수 있는 방법은 단 하나뿐이다. 좋아하는 일을 하는 것. 그러기 위해 행동하자. 지금까지 자신을 불행하게 했던 일들을 당장 그만두고, 행복한 인생을 살기 위해 움직이자. 단지 그것 하나만을 위해 이 책을 썼다고 감히 말할 수 있을 만큼 인생에 있어서 '좋아하는 일'은 굉장히 중요하다.</p>
+<p class="quote-source">성공의 비밀</p>
+</blockquote>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="work|자기계발" data-rating="2" data-year="2023" data-text="지금 나에게 모든 것을 걸어라 앤 하이엇 워라밸을 바라는 평범한 직장인에게 도움이 되는 책이 아니다."><a class="book" href="/2023/03/blog-post_9.html" style="--paper:#882600;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2023/03/blog-post_9.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/03/blog-post_9.svg" alt="" loading="lazy"><span class="foot"><span class="t">지금 나에게 모든 것을 걸어라</span><span class="a">앤 하이엇</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">워라밸을 바라는 평범한 직장인에게 도움이 되는 책이 아니다.</span></a></li><li data-subject="education|공부법" data-rating="4" data-year="2025" data-text="80:20 학습법 피터 홀린스 자기 개발 서적 읽는 사람치고, 파레토 법칙을 모르는 이가 있을까."><a class="book" href="/2025/06/8020.html" style="--paper:#ffc72e;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/06/8020.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/06/8020.svg" alt="" loading="lazy"><span class="foot"><span class="t">80:20 학습법</span><span class="a">피터 홀린스</span><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span></span></span><span class="saying">자기 개발 서적 읽는 사람치고, 파레토 법칙을 모르는 이가 있을까.</span></a></li><li data-subject="work|자기계발" data-rating="4" data-year="2024" data-text="가진 돈은 몽땅 써라 : 먹고 놀고 마시는 데 목숨 걸어라, 다시 살 수 없는 것들에 투자하라 호리에 다카후미 그나마 풍족한 세상이다."><a class="book" href="/2024/11/blog-post_56.html" style="--paper:#47260f;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2024/11/blog-post_56.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2024/11/blog-post_56.svg" alt="" loading="lazy"><span class="foot"><span class="t">가진 돈은 몽땅 써라 : 먹고 놀고 마시는 데 목숨 걸어라, 다시 살 수 없는 것들에 투자하라</span><span class="a">호리에 다카후미</span><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span></span></span><span class="saying">그나마 풍족한 세상이다.</span></a></li><li data-subject="work|자기계발" data-rating="2" data-year="2024" data-text="퍼스널 애자일 퍼스널 칸반 짐 벤슨 토니안 드마리아 배리 이미 표지에 내용 요약이 있어, 굳이 읽어야 할지 고민했다."><a class="book" href="/2024/01/blog-post.html" style="--paper:#f26829;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2024/01/blog-post.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2024/01/blog-post.svg" alt="" loading="lazy"><span class="foot"><span class="t">퍼스널 애자일 퍼스널 칸반</span><span class="a">짐 벤슨, 토니안 드마리아 배리</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">이미 표지에 내용 요약이 있어, 굳이 읽어야 할지 고민했다.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><a href="/2023/03/9.html"><small>이전 기록</small>개발자 원칙</a><a href="/2023/04/blog-post_2.html"><small>다음 기록</small>엔드 오브 타임</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "오늘 또 일을 미루고 말았다";
+const authors = ["나카지마 사토시"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>

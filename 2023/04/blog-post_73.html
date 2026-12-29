@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>은밀한 설계자들 - 클라이브 톰슨 서평 | Record</title><meta name="description" content="여러 사례를 읽는 재미가 커서, 아껴가며 봤다."><link rel="canonical" href="https://record-books.github.io/2023/04/blog-post_73.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="은밀한 설계자들"><meta property="og:description" content="여러 사례를 읽는 재미가 커서, 아껴가며 봤다."><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2023/04/blog-post_73.html"><meta property="og:image" content="https://record-books.github.io/previews/2023/04/blog-post_73.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"은밀한 설계자들","author":[{"@type":"Person","name":"클라이브 톰슨"}]},"reviewRating":{"@type":"Rating","ratingValue":3,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2023-04-15"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#bdeed8;--on-paper:#15161a"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2023/04/blog-post_73.svg"><img src="/art/slim/2023/04/blog-post_73.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">은밀한 설계자들</h1><p class="facts"><span>지은이 클라이브 톰슨</span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span><time datetime="2023-04-15">2023년 4월 15일</time><a href="/genre/%EC%BB%B4%ED%93%A8%ED%84%B0.html">컴퓨터</a></span></p></div></header><div class="read prose" style="--rule-light:#006a55;--rule-dark:#bdeed8"><p>여러 사례를 읽는 재미가 커서, 아껴가며 봤다.</p>
+<blockquote id="q1" data-chapter="영원한 숙적, 버그" data-speaker="" data-pagefind-title="영원한 숙적, 버그">
+<p>학교를 갓 졸업한 젊은 프로그래머들에게 위험할 수 있다. 이들은 영업, 마케팅, 조직운영에 종사하며 회사가 망하는 것을 막는 비기술직 직원들의 가치를 이해하지 못한다. (오랜 세월 프로그래머로 일했던 Chad Fowle는 자신의 저서 <span class="tie">&lt;T</span>he Passionate Programmer&gt;에서 "나는 스텝 회의에 참석해 나와 전혀 관계없어 보이는 숫자들이 가득한 그래프를 잇달아 봤다. 나와 내 팀 동료는 함께 일렬로 앉아 있었는데, 마치 오랫동안 차를 타 좀이 쑤셔 어쩔 줄 모르는 아이들 같았다. 우리 중 어느 누구도 발표 내용을 이해하지 못했다. 아니 애당초 이해할 생각도 없었다. 회의가 끝났을 때 우리는 회의를 소집한 무능력한 관리자 때문에 시간을 낭비했다고 투덜거렸다. 그때를 다시 생각해 보면, 내가 얼마나 바보 같았는지 알겠다"라고 후회하듯 썼다.</p>
+<p class="quote-source">영원한 숙적, 버그</p>
+</blockquote>
+<blockquote id="q2" data-chapter="영원한 숙적, 버그" data-speaker="" data-pagefind-title="영원한 숙적, 버그">
+<p>내 친구 Gabriella Coleman은 지난 몇 년간 해커 문화를 상세히 연구해 온 인류학자다. 그녀는 프로그래밍과 글쓰기에 관한 흥미로운 사실에 주목하고 있다. "네게 글쓰기 두려움은 있지만, 프로그래밍에 대한 두려움은 없는 것 같네." 그녀가 내게 말했다. "물론 몇몇 작가들은 글쓰기를 정말로 좋아해. 그러나 글쓰기의 괴로움과 괴로움으로 인한 머뭇거림에 관해서는 흔하게 들을 수 있지. 반면에 프로그래머의 경우 그런 괴로움을 가진 사람을 찾을 수가 없더군. 오히려 '나 다시 프로그래밍 할래!'라고 하더라고."</p>
+<p class="quote-source">영원한 숙적, 버그</p>
+</blockquote>
+<blockquote id="q3" data-chapter="이들을 이해해야 세상을 이해한다" data-speaker="" data-pagefind-title="이들을 이해해야 세상을 이해한다">
+<p>그녀는 프로그래머 남자친구와 여행을 가곤 했는데, 그는 1센티미터조차 허투루 사용하지 않으며 마치 테트리스를 하듯 트렁크에 짐을 정리했다. 더욱 놀라운 것은 가장 자주 사용할 물건은 좀 더 쉽게 꺼낼 수 있도록 맨 위에 신경 써서 놓아둔다는 점이다. 이를 기술적으로 비유하면 주기적으로 사용하는 데이터를 좀 더 빨리 사용할 수 있도록 캐시에 저장하는 것과 같다. '트렁크에 짐을 넣은 후, 무슨 큰일이라도 한 듯 정말 뿌듯해하죠." 그녀가 웃으며 말했다.</p>
+<p class="quote-source">이들을 이해해야 세상을 이해한다</p>
+</blockquote>
+<blockquote id="q4" data-chapter="10X 프로그래머가 세상을 바꾼다?" data-speaker="" data-pagefind-title="10X 프로그래머가 세상을 바꾼다?">
+<p>구글 프로그래머들은 닷지불 코드를 철저히 분석했다. 크롤리의 기억에 따르면 그들의 반응은 '너무 황당해 소름 끼칠 지경이다'였다. ... 크롤리는 그들에게 자신 또한 닷지볼 프로그램이 끔찍할 만큼 형편없으며, 최적화와는 거리가 멀고 엉망진창으로 작성돼 있다는 사실을 잘 알고 있다고 답했다. ... 여러분이 만든 시제품이 정말로 기발하고, 새롭고, 흥미로운 것이라면, 당신이 이 세상에서 '가장 뛰어난 프로그래머인지 아닌지는 중요하지 않다. "그런 사실은 전혀 중요하지 않아요. 개똥만큼도 쓸모가 없죠." 크롤리가 웃으면서 말했다. "당신의 아이디어가 훌륭하다면, 뛰어난 프로그래머들을 채용해 만들면 되니까요."</p>
+<p class="quote-source">10X 프로그래머가 세상을 바꾼다?</p>
+</blockquote>
+<blockquote id="q5" data-chapter="시작에는 여성이 있었다" data-speaker="" data-pagefind-title="시작에는 여성이 있었다">
+<p>초보 신입생들이 처음 2년만 떠나지 않고 버틸 수 있다면, 프로그래밍 경험을 가지고 입학한 동기들을 따라잡을 수 있다는 사실을 알고 있었다. ... 교수들 또한 고정관념을 바꾸었다. 그들은 수년간 프로그래밍 경험이 있는 학생들이 본질적으로 프로그래밍에 타고났다는 생각을 암묵적으로 해왔다. "카네기 멜런 대학교는 프로그래밍 경험을 가진 학생들을 우대했었죠." 피셔 교수가 말했다. 그러나 이제 교수들은 그런 생각과 정책이 올바르지 않다는 것을 알았다. 즉, 피셔 교수가 이야기했듯이 교수들은 자신들이 '경험'과 '소질'을 제대로 구분하지 못했다는 것을 깨달았고, 초보 신입생 또한 기대를 가지고 용기를 북돋아주며 가르치면 경험 있는 신입생 못지않게 놀라운 재능을 빠르게 꽃 피울 수 있다는 것을 알게 되었다.</p>
+<p class="quote-source">시작에는 여성이 있었다</p>
+</blockquote>
+<blockquote id="q6" data-chapter="인공지능은 정말 인간을 대신할 수 있을까?" data-speaker="" data-pagefind-title="인공지능은 정말 인간을 대신할 수 있을까?">
+<p>인공지능 시스템 설계자가 현실 속 인종차별을 조금도 고치지 않고 그대로 적용한다면, 이미 그것은 현실 속 인종차별이 지속되어도 괜찮다는 도덕적 선택을 하고 있다는 뜻이다. ... 최고의 인공지능 전문가들조차 일부는 상당한 불안감을 느끼며, 딥러닝 인공지능 기술을 작동시키는 일에 집중하기보다 딥러닝 인공지능 기술이 어떻게 작동하는지 설명하는 일에 집중해야 한다고 말한다.</p>
+<p class="quote-source">인공지능은 정말 인간을 대신할 수 있을까?</p>
+</blockquote>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="science|컴퓨터" data-rating="4" data-year="2025" data-text="챗gpt가 쏘아올린 신직업 프롬프트 엔지니어 서승완 채시은 시의적절한 책. 기술을 활용하는 방법이란 보통 매뉴얼에 쓰여 있는 것 아닌가."><a class="book" href="/2025/11/gpt.html" style="--paper:#00705a;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/11/gpt.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/gpt.svg" alt="" loading="lazy"><span class="foot"><span class="t">챗GPT가 쏘아올린 신직업 프롬프트 엔지니어</span><span class="a">서승완, 채시은</span><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span></span></span><span class="saying">시의적절한 책. 기술을 활용하는 방법이란 보통 매뉴얼에 쓰여 있는 것 아닌가.</span></a></li><li data-subject="humanities|글쓰기·말하기" data-rating="3" data-year="2025" data-text="생산적 의견 대립 버스터 벤슨 한국에서 정치적 소신을 얘기하려면, 많은 조심성과 눈치, 세심한 배려가 있어야 한다."><a class="book" href="/2025/11/blog-post_70.html" style="--paper:#c3a5f3;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/11/blog-post_70.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_70.svg" alt="" loading="lazy"><span class="foot"><span class="t">생산적 의견 대립</span><span class="a">버스터 벤슨</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">한국에서 정치적 소신을 얘기하려면, 많은 조심성과 눈치, 세심한 배려가 있어야 한다.</span></a></li><li data-subject="science|과학" data-rating="3" data-year="2022" data-text="과학드림의 이상하게 빠져드는 과학책 김정훈 대머리 독수리는 왜 대머리인지, 삼엽충은 왜 다 사라졌는지, 이런 것들이 궁금하지 않은 이유는 뭘까."><a class="book" href="/2022/12/blog-post_13.html" style="--paper:#7fdcc0;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2022/12/blog-post_13.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2022/12/blog-post_13.svg" alt="" loading="lazy"><span class="foot"><span class="t">과학드림의 이상하게 빠져드는 과학책</span><span class="a">김정훈</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">대머리 독수리는 왜 대머리인지, 삼엽충은 왜 다 사라졌는지, 이런 것들이 궁금하지 않은 이유는 뭘까.</span></a></li><li data-subject="science|컴퓨터" data-rating="3" data-year="2025" data-text="모던 리눅스 교과서 마이클 하우센블라스 치매 예방을 위해서라도 새로운 것 해보기."><a class="book" href="/2025/11/blog-post_95.html" style="--paper:#04382f;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/11/blog-post_95.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_95.svg" alt="" loading="lazy"><span class="foot"><span class="t">모던 리눅스 교과서</span><span class="a">마이클 하우센블라스</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">치매 예방을 위해서라도 새로운 것 해보기.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><a href="/2023/04/blog-post_15.html"><small>이전 기록</small>이어령의 마지막 수업</a><a href="/2023/04/blog-post_39.html"><small>다음 기록</small>이게 무슨 일이야!</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "은밀한 설계자들";
+const authors = ["클라이브 톰슨"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>

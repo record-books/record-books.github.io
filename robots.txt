@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://record-books.github.io/sitemap-index.xml

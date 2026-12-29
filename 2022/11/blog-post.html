@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>책이라는 밥 - 이석연 서평 | Record</title><meta name="description" content="'읽기와 쓰기는 하나' 라고 한다. 베껴 쓰고, 다시 쓰고, 고쳐 쓰고, 외워야 독서가 완성된다는 것인데... 흥미롭게 읽고 나서도 두어 달 지나면 무슨 내용이었는지 기억나지 않아, 내가 그 책을 읽었다고 말하기 어려운 때가 있다. 좋은 책을 두 번이나 읽는다는 데야…"><link rel="canonical" href="https://record-books.github.io/2022/11/blog-post.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="책이라는 밥"><meta property="og:description" content="'읽기와 쓰기는 하나' 라고 한다. 베껴 쓰고, 다시 쓰고, 고쳐 쓰고, 외워야 독서가 완성된다는 것인데... 흥미롭게 읽고 나서도 두어 달 지나면 무슨 내용이었는지 기억나지 않아, 내가 그 책을 읽었다고 말하기 어려운 때가 있다. 좋은 책을 두 번이나 읽는다는 데야…"><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2022/11/blog-post.html"><meta property="og:image" content="https://record-books.github.io/previews/2022/11/blog-post.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"책이라는 밥","author":[{"@type":"Person","name":"이석연"}]},"reviewRating":{"@type":"Rating","ratingValue":4,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2022-11-20"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#5a2fb0;--on-paper:#ffffff"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2022/11/blog-post.svg"><img src="/art/slim/2022/11/blog-post.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">책이라는 밥</h1><p class="facts"><span>지은이 이석연</span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span><time datetime="2022-11-20">2022년 11월 20일</time><a href="/genre/%EB%8F%85%EC%84%9C.html">독서</a></span></p></div></header><div class="read prose" style="--rule-light:#5a2fb0;--rule-dark:#e4caff"><p>'<strong>읽기와 쓰기는 하나</strong>' 라고 한다. 베껴 쓰고, 다시 쓰고, 고쳐 쓰고, 외워야 독서가 완성된다는 것인데...</p>
+<p>흥미롭게 읽고 나서도 두어 달 지나면 무슨 내용이었는지 기억나지 않아, 내가 그 책을 읽었다고 말하기 어려운 때가 있다. 좋은 책을 두 번이나 읽는다는 데야 꼭 나쁘달 수는 없지만, 이러다간 읽은 책을 처음 본 것인 양 읽겠다. 영화를 볼 때도 그런 일은 종종 생긴다. 기억력 감퇴를 탓하다가 점점 바보가 되는 건 아닌지 하는 불길함도 든다. 게다가 이전에 그 책이나 영화를 보던 시간은 인생에서 그저 블랙홀에 빨려 사라진 것이나 마찬가지다.</p>
+<p>그래서 블로그를 써보기로 했다. 읽고나서 '<strong>이 책을 읽었다</strong>'고 말하기 위해서.</p>
+<p>'제1부 독서는 기술이다'를 흥미롭게 봤다. 책의 나머지는 저자의 독서 노트를 겸한 책 소개인데, 다 좋은... 읽으면 유익한... 그런 책이다. 몇몇은 메모해 두었으나, 독서에도 취향이란 게 있는 것이라서 읽게 될 지는 모르겠다.</p>
+<p>'이어령의 마지막 수업' 은 꼭 봐야 겠다.</p>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="humanities|독서" data-rating="3" data-year="2022" data-text="슬기로운 독서생활 정예슬 책을 많이 읽다 보면 내 독서법이 맞는지 의구심이 든단다."><a class="book" href="/2022/11/blog-post_20.html" style="--paper:#5a2fb0;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2022/11/blog-post_20.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2022/11/blog-post_20.svg" alt="" loading="lazy"><span class="foot"><span class="t">슬기로운 독서생활</span><span class="a">정예슬</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">책을 많이 읽다 보면 내 독서법이 맞는지 의구심이 든단다.</span></a></li><li data-subject="humanities|인생론" data-rating="2" data-year="2023" data-text="이어령의 마지막 수업 김지수 이어령 급사를 당할 게 아니라면 나는 나의 죽음을 예감할 것이고, 그때에 누구에게 무슨 말이 하고 싶어 질까."><a class="book" href="/2023/04/blog-post_15.html" style="--paper:#5a2fb0;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2023/04/blog-post_15.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/04/blog-post_15.svg" alt="" loading="lazy"><span class="foot"><span class="t">이어령의 마지막 수업</span><span class="a">김지수, 이어령</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">급사를 당할 게 아니라면 나는 나의 죽음을 예감할 것이고, 그때에 누구에게 무슨 말이 하고 싶어 질까.</span></a></li><li data-subject="humanities|독서" data-rating="2" data-year="2025" data-text="독서의 태도 데이먼 영 어려워서 반도 채 못 봤지만 나중에 다시 보기 위해 남겨 두는 메모"><a class="book" href="/2025/06/blog-post_15.html" style="--paper:#c3a5f3;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/06/blog-post_15.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/06/blog-post_15.svg" alt="" loading="lazy"><span class="foot"><span class="t">독서의 태도</span><span class="a">데이먼 영</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">어려워서 반도 채 못 봤지만 나중에 다시 보기 위해 남겨 두는 메모</span></a></li><li data-subject="humanities|독서" data-rating="2" data-year="2022" data-text="독서법이 잘못됐습니다 아바타로 독서의 행위는 아웃풋 독서로 이어져야 한다."><a class="book" href="/2022/11/blog-post_99.html" style="--paper:#c3a5f3;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2022/11/blog-post_99.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2022/11/blog-post_99.svg" alt="" loading="lazy"><span class="foot"><span class="t">독서법이 잘못됐습니다</span><span class="a">아바타로</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">독서의 행위는 아웃풋 독서로 이어져야 한다.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><span></span><a href="/2022/11/blog-post_20.html"><small>다음 기록</small>슬기로운 독서생활</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "책이라는 밥";
+const authors = ["이석연"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>

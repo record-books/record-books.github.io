@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>학문의 즐거움 - 히로나카 헤이스케 서평 | Record</title><meta name="description" content="이 책, 너도 꼭 봐라."><link rel="canonical" href="https://record-books.github.io/2023/05/blog-post_18.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="학문의 즐거움"><meta property="og:description" content="이 책, 너도 꼭 봐라."><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2023/05/blog-post_18.html"><meta property="og:image" content="https://record-books.github.io/previews/2023/05/blog-post_18.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"학문의 즐거움","author":[{"@type":"Person","name":"히로나카 헤이스케"}]},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2023-05-18"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#5a2fb0;--on-paper:#ffffff"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2023/05/blog-post_18.svg"><img src="/art/slim/2023/05/blog-post_18.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">학문의 즐거움</h1><p class="facts"><span>지은이 히로나카 헤이스케</span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 5"><span>●●●●●</span><span class="off"></span></span><time datetime="2023-05-18">2023년 5월 18일</time><span>에세이</span></span></p></div></header><div class="read prose" style="--rule-light:#5a2fb0;--rule-dark:#e4caff"><p>이 책, 너도 꼭 봐라.</p>
+<blockquote id="q1" data-chapter="끝까지 해내는 것이 중요하다" data-speaker="" data-pagefind-title="끝까지 해내는 것이 중요하다">
+<p>나는 수학을 연구하는 데 있어서 '끈기'를 신조로 삼고 있다. 문제를 해결하기까지에는 남보다 더 시간이 걸리지만 끝까지 관철하는 끈기만큼은 누구에게도 뒤지지 않는다고 생각한다. 다른 사람이 한 시간에 해치우는 것을 두 시간이 걸리거나, 또 다른 사람이 1년에 하는 일을 2년이 걸리더라도 결국 하고야 만다. 시간이 얼마나 걸리는가 하는 것보다는 끝까지 해내는 것이 더 중요하다는 게 나의 신조이다. 이러한 신조가 몸에 배어서인지 나는 한 가지 문제를 택하면 처음부터 남보다 두세 배의 시간을 들일 각오로 시작한다. 인간은 1백40억 개나 되는 뇌세포 중에서 보통 10퍼센트, 많아야 20퍼센트밖에 사용하지 않는다고 한다. 잠자고 있는 세포들을 사용하기 위해서는 남보다 두세 배의 시간을 투자할 수밖에 없다. 적어도 나는 그 방법밖에 없다고 생각한다. 또 그것이 보통 두뇌를 가진 인간이 할 수 있는 유일한 최선의 방법이라고 믿고 있다.</p>
+<p class="quote-source">끝까지 해내는 것이 중요하다</p>
+</blockquote>
+<blockquote id="q2" data-chapter="마침내 수학의 길로" data-speaker="" data-pagefind-title="마침내 수학의 길로">
+<p>한 인간의 삶은 인연에 지배되는 것인지도 모른다. 부모에게서 이어받은 것. 가까운 친구에게서 배운 것. 또 몇 번의 시행착오를 통해 얻은 체험적 지식 등이 눈에 보이지 않는 덩어리로 자기 자신 속에 축적되어 '인'을 만든다. 그 '인'이 '연'을 얻어서 그 사람의 희망이 되고 행동이 되고 결단이 되고 길이 만들어진다. 지금까지의 나 자신을 돌이켜보면 그렇게만 느껴진다. 살아 있다는 것은 부단히 무엇인가를 배우고 노력하는 것을 의미한다. 그리고 바로 그 배우고 노력한 것이 인생을 만들어 가는 것이 아닐까 하는 생각을 절실히 하게 된다.</p>
+<p class="quote-source">마침내 수학의 길로</p>
+</blockquote>
+<blockquote id="q3" data-chapter="체념도 필요하다" data-speaker="" data-pagefind-title="체념도 필요하다">
+<p>이 세상에는 상대가 되지 않을 정도로 우수한 사람들이 수두룩하다. 그런 우수한 사람들을 일일이 질투하는 것은 아무런 도움도 안 된다. ... 체념한다고 해서 모두를 포기하는 것은 아니다. 그렇게 하면 질투심이 안 생긴다. 그리고 남을 질투하는 마음이 없으면 자기의 정신 에너지가 조금도 소모되는 일이 없고 판단력도 둔해지지 않는다. 결국 그것이 창조로 이어져 갈 것이라고 나는 생각한다. 체념하는 기술을 알아두는 것, 그것은 창조하는 데 관련되는 정신 에너지를 제어하고 증폭하는 데 대단히 중요한 것 중의 하나이다.</p>
+<p class="quote-source">체념도 필요하다</p>
+</blockquote>
+<blockquote id="q4" data-chapter="하고 싶은 것을 하자" data-speaker="" data-pagefind-title="하고 싶은 것을 하자">
+<p>흔히 기업 팸플릿 등에서 "소비자의 필요(needs)를 잘 파악하여..."와 같은 말을 쓰는데 이것은 좋은 표현이 못 된다. 필요는 과거의 지식으로부터 도출된 것이기 때문에 그것을 쓰려면 "소비자의 욕망(want)을 간파해서…"라고 쓰는 것이 맞는 표현일 것이다. 어쨌든 필요는 이성에 의한 판단에서 생긴 필요, 욕망은 현재 자기 속에 있는 무언가 견딜 수 없는 경우에 따라서는 참을 수 없어서 폭발할 정도의 정념으로부터 생기는 필요라고 해석해도 좋을 것이다.</p>
+<p class="quote-source">하고 싶은 것을 하자</p>
+</blockquote>
+<blockquote id="q5" data-chapter="묻고, 듣고, 또 묻고" data-speaker="" data-pagefind-title="묻고, 듣고, 또 묻고">
+<p>미국에서는 질문을 통해 배운다. 즉, 귀로 배우는 '이학'이 학문의 한 방법으로 널리 쓰이고 있다. 일본 사람들은 일반적으로 '좋은 질문'과 '시시한 질문'을 구별하고, 실제로 답을 알면서도 자기 재능이나 발상을 과시하기 위하여 질문하는 경향이 있다. 미국 사람들은 좋은 질문이나 시시한 질문에 상관없이 모르는 것은 무엇이든지 질문하고 할 수만 있다면 질문만으로 다 배워 보겠다는 자세가 있다. 일류 대학의 학생이라면, 이 이학만으로 단기간 내에 상당한 수준까지 배울 수가 있다. 가령 3, 4백 페이지 분량의 책에 써진 내용을 배우려고 할 때, 학생은 교수에게 가서 "이 책에는 무엇이 써져 있습니까?"하고 일본의 대학에서는 상상도 할 수 없는 질문을 한다.</p>
+<p class="quote-source">묻고, 듣고, 또 묻고</p>
+</blockquote>
+<blockquote id="q6" data-chapter="잠자는 가능성을 깨우자" data-speaker="" data-pagefind-title="잠자는 가능성을 깨우자">
+<p>죽음이 없으면 삶이 존재하지 않는다. 죽음이 있기 때문에 비로소 삶이 존재한다. 그 철학자가 말했듯이 장식된 관만을 보게 되는 서양의 아이들은 확실히 삶과 그 뒷면에 존재하는 죽음을 모르기 때문에 삶의 가치를 인식할 기회를 빼앗겼다고 말할 수 있다. 살아 있다는 것은 그 자체가 대단한 것이다. 그 값진 삶을 보다 멋지게 사는 것은 살아 있는 사람의 특권이다. 그 특권을 포기하는 것은 어떤 뜻에서는 죽은 사람에 대한 모독이라고 말할 수 있지 않을까?</p>
+<p class="quote-source">잠자는 가능성을 깨우자</p>
+</blockquote>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="math|수학" data-rating="2" data-year="2025" data-text="초딩도 아는 방정식과 군론 장은성 초등학생을 위한 책은 아니다."><a class="book" href="/2025/11/blog-post_18.html" style="--paper:#e3ecff;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/11/blog-post_18.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_18.svg" alt="" loading="lazy"><span class="foot"><span class="t">초딩도 아는 방정식과 군론</span><span class="a">장은성</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">초등학생을 위한 책은 아니다.</span></a></li><li data-subject="humanities|독서" data-rating="3" data-year="2025" data-text="포토리딩 폴 r. 쉴리 첫 페이지에, 포토리딩 하라고 써 있다."><a class="book" href="/2025/06/r.html" style="--paper:#e0d0fb;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/06/r.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/06/r.svg" alt="" loading="lazy"><span class="foot"><span class="t">포토리딩</span><span class="a">폴 R. 쉴리</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">첫 페이지에, 포토리딩 하라고 써 있다.</span></a></li><li data-subject="science|컴퓨터" data-rating="4" data-year="2025" data-text="챗gpt가 쏘아올린 신직업 프롬프트 엔지니어 서승완 채시은 시의적절한 책. 기술을 활용하는 방법이란 보통 매뉴얼에 쓰여 있는 것 아닌가."><a class="book" href="/2025/11/gpt.html" style="--paper:#00705a;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/11/gpt.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/gpt.svg" alt="" loading="lazy"><span class="foot"><span class="t">챗GPT가 쏘아올린 신직업 프롬프트 엔지니어</span><span class="a">서승완, 채시은</span><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span></span></span><span class="saying">시의적절한 책. 기술을 활용하는 방법이란 보통 매뉴얼에 쓰여 있는 것 아닌가.</span></a></li><li data-subject="humanities|심리학" data-rating="2" data-year="2023" data-text="인지니어스 티나 실리그 그렇구나! 브레인스토밍은 원래 어려운 거구나."><a class="book" href="/2023/01/blog-post_13.html" style="--paper:#c3a5f3;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2023/01/blog-post_13.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/01/blog-post_13.svg" alt="" loading="lazy"><span class="foot"><span class="t">인지니어스</span><span class="a">티나 실리그</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">그렇구나! 브레인스토밍은 원래 어려운 거구나.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><a href="/2023/05/blog-post_7.html"><small>이전 기록</small>언락</a><a href="/2023/05/blog-post_6.html"><small>다음 기록</small>툭하면 아픈 아이, 흔들리지 않고 키우기</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "학문의 즐거움";
+const authors = ["히로나카 헤이스케"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>

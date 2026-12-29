@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>알고리즘에 대한 거의 모든 것 - 크리스 블리클리 서평 | Record</title><meta name="description" content="수준 있는 알고리즘의 역사를 다루고 있다. 생소한 것은 인터넷 검색으로 찾아보고 나서야 겨우 이해했다. 수학 위인의 일화를 나열한 교양서는 흔한데 왜 컴퓨터 과학에는 그런 게 없지? 이 책은 그런 교양서로서 훌륭하다."><link rel="canonical" href="https://record-books.github.io/2024/11/blog-post_91.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="알고리즘에 대한 거의 모든 것"><meta property="og:description" content="수준 있는 알고리즘의 역사를 다루고 있다. 생소한 것은 인터넷 검색으로 찾아보고 나서야 겨우 이해했다. 수학 위인의 일화를 나열한 교양서는 흔한데 왜 컴퓨터 과학에는 그런 게 없지? 이 책은 그런 교양서로서 훌륭하다."><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2024/11/blog-post_91.html"><meta property="og:image" content="https://record-books.github.io/previews/2024/11/blog-post_91.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"알고리즘에 대한 거의 모든 것","author":[{"@type":"Person","name":"크리스 블리클리"}]},"reviewRating":{"@type":"Rating","ratingValue":4,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2024-11-09"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#7fdcc0;--on-paper:#15161a"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2024/11/blog-post_91.svg"><img src="/art/slim/2024/11/blog-post_91.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">알고리즘에 대한 거의 모든 것</h1><p class="facts"><span>지은이 크리스 블리클리</span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 4"><span>●●●●</span><span class="off">●</span></span><time datetime="2024-11-09">2024년 11월 9일</time><a href="/genre/%EC%BB%B4%ED%93%A8%ED%84%B0.html">컴퓨터</a></span></p></div></header><div class="read prose" style="--rule-light:#0a3f52;--rule-dark:#7fdcc0"><p>수준 있는 알고리즘의 역사를 다루고 있다. 생소한 것은 인터넷 검색으로 찾아보고 나서야 겨우 이해했다. 수학 위인의 일화를 나열한 교양서는 흔한데 왜 컴퓨터 과학에는 그런 게 없지? 이 책은 그런 교양서로서 훌륭하다.</p>
+<blockquote id="q1" data-chapter="인공지능의 등장" data-speaker="" data-pagefind-title="인공지능의 등장">
+<p>미국 뉴햄프셔주 다트버스대학교의 수학 조교수였던 메카시는 이 제안에서 다음과 같이 썼다. <span class="tie">&lt;현</span>재의 목적에 비추어 볼 때 인공지능 문제는, 인간이 그렇게 행동한다면 '총명하다'라고 인정받을 만한 방식으로 기계가 행동하도록 만드는 것이라고 할 수 있다.&gt; 그의 설명으로 사람들에게 AI가 무엇을 의미하는지 이해시킬 수는 있었으나, 이 정의에는 문제가 있었다. 지능에는 여러 측면이 있지만, 여기서는 특정한 한 측면만 생각해 보자. 1940년 이전에는 사람들 대부분이 체커 게임을 하려면 지능이 필요하다고 말했을 것이다. 게임판의 위치를 이해하고, 이길 수 있는 수를 생각해야 하기 때문이다. 그러나 지금 사람들은 알고리즘을 수행하는 데 꼭 지능이 필요하지는 않다는 말에 동의할 것이다. 뻔한 단계를 거쳐 한 수씩 두는 것은 아주 사소한 일이며, 일반적인 기계도 할 수 있으니 말이다. 바로 이것이 문제다. 게임 알고리즘이 알려지지 않았을 때는 체커 게임을 하기 위해 지능이 필요했다. 하지만 체커 게임 알고리즘이 알려지자마자, 체커 게임은 지능을 요하지 않는 게임이 되어버렸다. ... 알고리즘과 컴퓨터가 꾸준히 발전하면서 인간 지능의 경계는 계속 수정되었다. 계산기가 나오기 전에는, 사람들은 산수를 계산하는 데 지능이 필요하다고 생각했다. 스트레이치의 프로그램 이전에는 체커 게임을 하는 데 지능이 필요하다고 했다. 이를 바탕으로 미래를 그려보면, 알고리즘과 지능의 궁극적인 경계가 어디일지 궁금해진다. 언젠가는 인간의 지능 자체가 알고리즘이라는 것이 입증될지도 모른다.</p>
+<p class="quote-source">인공지능의 등장</p>
+</blockquote>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="science|컴퓨터" data-rating="3" data-year="2023" data-text="세상을 만드는 글자, 코딩 박준석 전공자가 읽어도 유익하다."><a class="book" href="/2023/02/blog-post_66.html" style="--paper:#04382f;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2023/02/blog-post_66.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/02/blog-post_66.svg" alt="" loading="lazy"><span class="foot"><span class="t">세상을 만드는 글자, 코딩</span><span class="a">박준석</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">전공자가 읽어도 유익하다.</span></a></li><li data-subject="science|기술" data-rating="3" data-year="2025" data-text="청소년이 함께 살아야 할 로봇과 ai 전승민 이래도 되나 싶게 ai가 내 삶을 비집고 들어왔다."><a class="book" href="/2025/11/ai.html" style="--paper:#7fdcc0;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/11/ai.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/ai.svg" alt="" loading="lazy"><span class="foot"><span class="t">청소년이 함께 살아야 할 로봇과 AI</span><span class="a">전승민</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">이래도 되나 싶게 AI가 내 삶을 비집고 들어왔다.</span></a></li><li data-subject="education|공부법" data-rating="2" data-year="2023" data-text="공부의 알고리즘 호시 도모히로 해당 사항 없는 사람 없겠지만, 속는 셈 치고, 읽어 볼만한다."><a class="book" href="/2023/04/blog-post_28.html" style="--paper:#ffc72e;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2023/04/blog-post_28.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2023/04/blog-post_28.svg" alt="" loading="lazy"><span class="foot"><span class="t">공부의 알고리즘</span><span class="a">호시 도모히로</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">해당 사항 없는 사람 없겠지만, 속는 셈 치고, 읽어 볼만한다.</span></a></li><li data-subject="science|컴퓨터" data-rating="3" data-year="2025" data-text="모던 리눅스 교과서 마이클 하우센블라스 치매 예방을 위해서라도 새로운 것 해보기."><a class="book" href="/2025/11/blog-post_95.html" style="--paper:#04382f;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/11/blog-post_95.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_95.svg" alt="" loading="lazy"><span class="foot"><span class="t">모던 리눅스 교과서</span><span class="a">마이클 하우센블라스</span><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span></span></span><span class="saying">치매 예방을 위해서라도 새로운 것 해보기.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><a href="/2024/11/blog-post_46.html"><small>이전 기록</small>혼자 수학 공부법</a><a href="/2024/11/blog-post_83.html"><small>다음 기록</small>인스타브레인</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "알고리즘에 대한 거의 모든 것";
+const authors = ["크리스 블리클리"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>

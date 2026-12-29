@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="ko" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>틀리지 않는 법 - 조던 엘렌버그 서평 | Record</title><meta name="description" content="확률 사례가 대부분이라는 것 빼곤 꽤 읽을 만한 책."><link rel="canonical" href="https://record-books.github.io/2024/11/blog-post_32.html"><meta name="google-site-verification" content="6x6apzK-_C71DbEEolMMXZkP-fj76GyOmXcKkQOB9wg"><meta name="naver-site-verification" content="adae0885b956be4aa7639d15c8512820f8bbc476"><meta property="og:title" content="틀리지 않는 법"><meta property="og:description" content="확률 사례가 대부분이라는 것 빼곤 꽤 읽을 만한 책."><meta property="og:type" content="article"><meta property="og:url" content="https://record-books.github.io/2024/11/blog-post_32.html"><meta property="og:image" content="https://record-books.github.io/previews/2024/11/blog-post_32.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Record"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Record" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><script>
+      // Dark unless the reader chose otherwise. A page kept or prepared by the browser catches up when it is shown.
+      const applyTheme = () => (document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark')
+      applyTheme()
+      addEventListener('pageshow', applyTheme)
+      document.addEventListener('prerenderingchange', applyTheme)
+      // The cover that was tapped grows into the header of its post, and shrinks back on return.
+      const nameCover = (address) => {
+        const link = [...document.querySelectorAll('main a')].find((a) => a.href === address)
+        const cover = [...(link?.querySelectorAll('.cover-art, .cover, .thumb') ?? [])].find((picture) => picture.checkVisibility())
+        if (cover) cover.style.viewTransitionName = 'cover'
+      }
+      addEventListener('pageswap', (event) => event.viewTransition && nameCover(event.activation.entry.url))
+      addEventListener('pagereveal', (event) => event.viewTransition && nameCover(navigation.activation.from?.url))
+    </script><script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Review","itemReviewed":{"@type":"Book","name":"틀리지 않는 법","author":[{"@type":"Person","name":"조던 엘렌버그"}]},"reviewRating":{"@type":"Rating","ratingValue":3,"bestRating":5,"worstRating":1},"author":{"@type":"Person","name":"ybidol","url":"https://record-books.github.io/"},"datePublished":"2024-11-08"}</script><script>(function(){const id = "171ce9b0-3470-4bf7-8ca5-a08d75cad11c";
+const host = "record-books.github.io";
+const minReadingMs = 10000;
+const ownerHash = "#not-me";
+
+    // The owner opens this address once in each browser, from the 확인 tab; phones have no console to do it in.
+    if (location.hash === ownerHash) {
+      localStorage.setItem('umami.disabled', '1')
+      alert('이 브라우저의 방문은 이제 세지 않습니다.')
+    }
+    const countVisit = () => {
+      const tracker = Object.assign(document.createElement('script'), { src: 'https://cloud.umami.is/script.js' })
+      Object.assign(tracker.dataset, { websiteId: id, domains: host, excludeSearch: 'true', excludeHash: 'true' })
+      document.head.append(tracker)
+
+      // Umami measures from the first to the last event, so a visit of one page needs an event on leaving to have a length.
+      const openedAt = performance.now()
+      const leave = () => {
+        if (document.visibilityState !== 'hidden' || performance.now() - openedAt < minReadingMs) return
+        document.removeEventListener('visibilitychange', leave)
+        window.umami?.track('읽음')
+      }
+      document.addEventListener('visibilitychange', leave)
+    }
+    // A page the browser only prepared is not a visit until it is shown.
+    if (document.prerendering) document.addEventListener('prerenderingchange', countVisit, { once: true })
+    else countVisit()
+  })();</script><link rel="stylesheet" href="/_astro/Base.B44WPBXp.css"></head><body><a href="#main" class="sr skip">본문으로 건너뛰기</a><header class="top wrap"><a class="brand" href="/"><span class="sr">Record</span><svg viewBox="0 0 170 30" aria-hidden="true"><g class="row"><svg x="0" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="29.5" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5M3.5 15H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="59" y="0" width="22.5" height="30"><path d="M22.5 3.5H3.5V26.5H22.5" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="88.5" y="0" width="22.5" height="30"><path d="M11.3 6H11.3A5.3 5.3 0 0 1 16.5 11.3V18.8A5.3 5.3 0 0 1 11.3 24H11.3A5.3 5.3 0 0 1 6 18.8V11.3A5.3 5.3 0 0 1 11.3 6Z" fill="none"/><rect x="3.5" y="3.5" width="15.5" height="23" rx="7.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="118" y="0" width="22.5" height="30"><path d="M3.5 30V3.5H19V15H3.5M9.9 15L20.1 32.1" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg><svg x="147.5" y="0" width="22.5" height="30"><path d="M3.5 3.5H13.4L19 9.1V20.9L13.4 26.5H3.5Z" fill="none" stroke-miterlimit="24" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg></g></svg></a><nav class="menu" aria-label="주 메뉴"><a href="/books.html">서재</a><a href="/stats.html">통계</a><a href="/search.html">검색</a><button id="theme-toggle" type="button" aria-label="밝은 화면과 어두운 화면 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.4v15.2a7.6 7.6 0 0 1 0-15.2Z"></path></svg></button></nav></header><main id="main"><article data-pagefind-body><header class="opened" style="--paper:#e3ecff;--on-paper:#15161a"><div class="cover-art"><picture><source media="(max-width: 47.99rem)" srcset="/art/narrow/2024/11/blog-post_32.svg"><img src="/art/slim/2024/11/blog-post_32.svg" alt=""></picture></div><div class="read"><h1 data-pagefind-meta="title">틀리지 않는 법</h1><p class="facts"><span>지은이 조던 엘렌버그</span><span data-pagefind-ignore><span class="rating" role="img" aria-label="만족도 5단계 중 3"><span>●●●</span><span class="off">●●</span></span><time datetime="2024-11-08">2024년 11월 8일</time><a href="/genre/%EC%88%98%ED%95%99.html">수학</a></span></p></div></header><div class="read prose" style="--rule-light:#2f5bff;--rule-dark:#e3ecff"><p>확률 사례가 대부분이라는 것 빼곤 꽤 읽을 만한 책.</p>
+<blockquote id="q1" data-chapter="우리가 복권에 당첨되리라 기대할 때 실제로 기대해야 할 것" data-speaker="" data-pagefind-title="우리가 복권에 당첨되리라 기대할 때 실제로 기대해야 할 것">
+<p>수학은 정신을 한계에 이르기까지 압박하는 게 아니라 오히려 강화한다. 내 경험으로는 어떤 감정이 극에 달한 순간에 내 정신의 다른 부분들이 토해 내는 불평을 가라앉히는 방법으로 수학 문제만 한 게 없다. 수학은 명상처럼 우리를 우주와 직접 이어 준다. 우리보다 더 크고, 우리보다 앞서 존재했고, 우리가 떠난 뒤에도 여기 남을 우주와 말이다. 오히려 나는 수학을 안 한다면 미칠지도 모르겠다.</p>
+<p class="quote-source">우리가 복권에 당첨되리라 기대할 때 실제로 기대해야 할 것</p>
+</blockquote>
+<blockquote id="q2" data-chapter="에필로그" data-speaker="" data-pagefind-title="에필로그">
+<p>수학은 또한 불확실한 것에 대해서 추론하게끔 해주는 수단, 불확실성을 완전히 길들이진 못할지언정 어느 정도 다스리게끔 해주는 수단이다. 도박꾼들에게 확률의 변덕을 가르쳐 주려고 나섰다가 결국 우주에서 가장 큰 불확실성에 내기를 거는 법을 알아낸 파스칼의 시대부터 줄곧 그랬다." 수학은 우리에게 원칙적인 방식에 따라 확신하지 않을 방법을 알려 준다. <span class="tie">&lt;거</span>참&gt; 하고 포기하고 마는 것이 아니라, <span class="tie">&lt;나</span>는 확신하지 않고, 확신하지 않는 이유는 이것이며, 확신하지 않는 정도는 대충이 수준입니다&gt;라고 굳게 단정하도록 해준다. 혹은 더 나아갈 수도 있다. <span class="tie">&lt;나</span>는 확신하지 않습니다. 그리고 당신도 확신하지 말아야 합니다&gt;라고. ... 낮에는 증명하고 밤에는 반증하는 습관은 수학에만 좋은 것이 아니다. 이 습관은 우리가 품은 사회적, 정치적, 과학적, 철학적 신념에 압박을 가해 보는 수단으로도 유용하다. 낮에는 우리가 믿는 것을 믿자. 그러나 밤에는 우리가 가장 귀하게 여기는 명제를 반박하려고 노력해 보 자. 대충 해서는 안 된다! 가능한 최대한, 사실은 믿지 않는 명제를 믿는 것처럼 생각해 보자. 우리가 그 시도를 통해서 스스로에게 기존 신념에서 벗어나도록 설득하는 데는 이르지 못하더라도, 우리가 믿는 것을 왜 믿는지에 대해서는 훨씬 더 잘 알게 될 것이다. 증명에 한 발 더 다가갈 것이다. ... 수학자들이 희한한 대상들을 지어낼 때 마음 내키는 대로 아무 말이나 다 할 수 있는 건 아니다. 그런 대상들은 제대로 정의되어야 하고, 일단 정의되었다면 그것은 나무나 물고기만큼이나 환각적이지 않은 것이 된다. 그것들은 그냥 그것들이다. 수학을 한다는 것은 영감의 계시를 느끼는 동시에 이성의 제약을 겪는 것이다. 이것은 모순이 아니다. 직관은 논리가 만들어 둔 좁은 통로를 통해 흘러들 때 훨씬 더 강화된다. 수학의 교훈은 단순하다. 이 교훈에는 숫자도 나오지 않는다. 그것은 바로 세상에는 구조가 존재한다는 것, 우리는 그 일부나마 이해할 수 있으므로 감각이 안겨 주는 것을 멍하니 바라보기만 할 필요가 없다는 것. 우리의 직관은 형식이라는 외골격을 입었을 때가 입지 않았을 때보다 더 강해진다는 것이다. 또한 수학적 확실성과 우리가 일상에서 적용하는 그보다 더 부드러운 확신은 서로 다른 일이라는 것, 가능하다면 우리는 늘 그 차이를 인식하려 애써야 한다는 것이다. 여러분이 좋은 것이 더 많다고 해서 항상 더 좋아지지는 않음을 이해할 때, 혹은 일어날 법하지 않은 일도 기회가 충분히 많이 주어진다면 자주 일어난다는 사실을 명심하여 볼티모어 주식 중개인의 유혹을 물리칠 때, 혹은 가장 확률이 높은 시나리오만을 고려하는 게 아니라 가능한 모든 시나리오들을 다 떠올린 뒤 어느 것이 좀 더 확률이 높고 어느 것은 좀 더 낮은지 고려하면서 결정할 때, 혹은 집단의 신념은 개개인의 신념과 동일한 규칙을 따른다는 생각을 버릴 때, 혹은 여러분의 직관이 형식적 추론이 깔아 둔 도로들을 따라서만 내달리도록 풀어 줄 때, 여러분은 방정식 하나 안 쓰고 그래프 하나 안 그리면서도 수학을 하고 있는 것이다. 다른 수단을 동원한 상식의 연장을 수행하고 있는 것이다. 우리가 이걸 언제 써먹겠느냐고? 여러분은 태어난 순간부터 수학을 해왔고, 앞으로도 영원히 그만두지 않을 것이다. 부디 잘 사용하기를.</p>
+<p class="quote-source">에필로그</p>
+</blockquote>
+<blockquote id="q3" data-chapter="" data-speaker="Samuel Beckett" data-pagefind-title="— Samuel Beckett">
+<p>Ever tried. Ever failed. No matter. Try Again. Fail again. Fail better</p>
+<p class="quote-source">— Samuel Beckett</p>
+</blockquote>
+<blockquote id="q4" data-chapter="하느님, 거기 계세요? 저예요, 베이즈 추론" data-speaker="" data-pagefind-title="하느님, 거기 계세요? 저예요, 베이즈 추론">
+<p>단서는 이렇다. p 값은 페이스북이 사용자 중 얼마의 비율에 딱지를 붙이는지는 고려하지만(2000명 중 1명), 인구 중 얼마의 비율이 테러리스트인지는 깡그리 무시한다. 이웃이 은밀한 테러리스트인지 아닌지를 판단할 때, 당신에게는 결정적인 사전 정보가 하나 있다. 바로 대부분의 사람은 테러리스트가 아니라는 사실이다! 그 뻔한 사실을 간과하면, 당신은 문제에 빠진다. 그러니 R.A.피셔가 말했듯 이, 당신은 모든 가설들을 이미 알고 있는 <span class="tie">&lt;증</span>거에 비추어&gt; 하나하나 평가해 보아야 한다.</p>
+<p class="quote-source">하느님, 거기 계세요? 저예요, 베이즈 추론</p>
+</blockquote>
+<blockquote id="q5" data-chapter="골턴의 타원" data-speaker="" data-pagefind-title="골턴의 타원">
+<p>나로서는 뭐라고 할 말이 없다. 수학은 틀리지 않도록 해주는 방법이지만, 모든 것에 대해서 틀리지 않도록 해주는 것은 아니다(미안하지만 환불은 안 됩니다!), 오류는 원죄와 같다. 우리는 그것을 안고 태어났고, 그것은 언제까지나 우리에게 깃들어 있을 것이므로, 그것이 우리 행동에 비치는 영향을 제약하고 싶다면 끊임없이 경계하는 수밖에 없다. 그리고 진정한 위험은, 우리가 일부 문제를 수학적으로 분석하는 능력을 키움으로써 자신의 신념을 전반적으로 확신하게 되었을 때 그 믿음이 우리가 여전히 틀리는 일에 대해서까지 부당하게 확장되는 것이다. 그때 우리는 오랜 세월에 걸쳐 자신의 덕성에 대한 믿음을 굳게 쌓은 나머지 자신이 저지르는 악한 행위조차 선이라고 믿어 버리는 독실한 신자들과 마찬가지다. 나는 그런 유혹에 저항하기 위해서 최선을 다하겠다. 하지만 여러분도 나를 주의 깊게 감시하라.</p>
+<p class="quote-source">골턴의 타원</p>
+</blockquote>
+</div></article><section class="part wrap" aria-labelledby="next"><div class="head"><h2 id="next">이어서 볼 기록</h2><p class="more"><a href="/books.html?rating=5">만족도 높은 기록</a></p></div><ul class="books rows"><li data-subject="math|수학" data-rating="5" data-year="2025" data-text="어떻게 수학을 사랑하지 않을 수 있을까? 카를 지크문트 이런 책이 한 권 더 있다는 것은 반가운 일이다"><a class="book" href="/2025/11/blog-post_36.html" style="--paper:#e3ecff;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2025/11/blog-post_36.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_36.svg" alt="" loading="lazy"><span class="foot"><span class="t">어떻게 수학을 사랑하지 않을 수 있을까?</span><span class="a">카를 지크문트</span><span class="rating" role="img" aria-label="만족도 5단계 중 5"><span>●●●●●</span><span class="off"></span></span></span></span><span class="saying">이런 책이 한 권 더 있다는 것은 반가운 일이다</span></a></li><li data-subject="math|수학" data-rating="2" data-year="2025" data-text="다시, 수학이 필요한 순간 김민형 "><a class="book" href="/2025/11/blog-post_98.html" style="--paper:#101f63;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/11/blog-post_98.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/11/blog-post_98.svg" alt="" loading="lazy"><span class="foot"><span class="t">다시, 수학이 필요한 순간</span><span class="a">김민형</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">책에서 옮긴 문장 1개</span></a></li><li data-subject="education|공부법" data-rating="2" data-year="2022" data-text="당신의 공부는 틀리지 않았다 사오tv 뇌의 각 부위 명칭은 대강이라도 알아 두는 게 좋겠다."><a class="book" href="/2022/12/tv.html" style="--paper:#ffd75e;--on-paper:#15161a"><img class="thumb" src="/art/thumb/2022/12/tv.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2022/12/tv.svg" alt="" loading="lazy"><span class="foot"><span class="t">당신의 공부는 틀리지 않았다</span><span class="a">사오TV</span><span class="rating" role="img" aria-label="만족도 5단계 중 2"><span>●●</span><span class="off">●●●</span></span></span></span><span class="saying">뇌의 각 부위 명칭은 대강이라도 알아 두는 게 좋겠다.</span></a></li><li data-subject="humanities|심리학" data-rating="5" data-year="2025" data-text="번아웃 로그아웃 크리스티나 매슬랙 마이클 p. 라이터 밥 굶을 걱정 없는 시절에 태어난 것에 감사한다."><a class="book" href="/2025/06/p.html" style="--paper:#5a2fb0;--on-paper:#ffffff"><img class="thumb" src="/art/thumb/2025/06/p.svg" alt="" width="56" height="78" loading="lazy"><span class="cover"><img class="art" src="/art/cover/2025/06/p.svg" alt="" loading="lazy"><span class="foot"><span class="t">번아웃 로그아웃</span><span class="a">크리스티나 매슬랙, 마이클 P. 라이터</span><span class="rating" role="img" aria-label="만족도 5단계 중 5"><span>●●●●●</span><span class="off"></span></span></span></span><span class="saying">밥 굶을 걱정 없는 시절에 태어난 것에 감사한다.</span></a></li></ul><nav class="turn" aria-label="이전 기록과 다음 기록"><a href="/2024/11/blog-post_56.html"><small>이전 기록</small>가진 돈은 몽땅 써라 : 먹고 놀고 마시는 데 목숨 걸어라, 다시 살 수 없는 것들에 투자하라</a><a href="/2024/11/blog-post_84.html"><small>다음 기록</small>손쉬운 해결책 : 자기계발 심리학은 왜 당신의 문제를 해결하지 못하는가</a></nav></section></main><footer class="foot-line wrap"><p>읽고 본 것을 기록합니다.</p><a href="/rss.xml">RSS</a></footer><script type="module">document.querySelector(`#theme-toggle`).addEventListener(`click`,()=>{let e=document.documentElement;e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`,localStorage.setItem(`theme`,e.dataset.theme)});</script></body></html><script>(function(){const title = "틀리지 않는 법";
+const authors = ["조던 엘렌버그"];
+
+  // Copies a passage together with where it comes from.
+  for (const quote of document.querySelectorAll('.prose blockquote')) {
+    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy', textContent: '문장 복사' })
+    button.addEventListener('click', async () => {
+      const paragraphs = [...quote.querySelectorAll('p:not(.quote-source), li:not(:has(p))')].map((paragraph) => paragraph.innerText)
+      const { speaker, chapter } = quote.dataset
+      const source = [speaker, `『${title}』`, ...authors, chapter].filter(Boolean).join(', ') + (speaker ? '에서 재인용' : '')
+      await navigator.clipboard.writeText(`${paragraphs.join('\n\n')}\n\n${source}`)
+      button.textContent = '복사했습니다'
+      setTimeout(() => (button.textContent = '문장 복사'), 2000)
+    })
+    quote.append(button)
+  }
+})();</script>
